@@ -18,6 +18,9 @@ const config = {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['var(--font-nunito-sans)', 'system-ui', 'sans-serif'],
+      },
       colors: {
         border: "var(--color-border)",
         input: "var(--color-input)",
